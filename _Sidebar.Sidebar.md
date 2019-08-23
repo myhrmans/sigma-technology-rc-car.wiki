@@ -8,4 +8,4 @@
 # [Software](#)
 * [Python - Jetson Nano](Python)
 * [C++ - Arduino](Arduino)
-* [CommunicationUDP/Ethernet](UDP/Ethernet)
+* [Communication with UDP/Ethernet](UDP/Ethernet)
