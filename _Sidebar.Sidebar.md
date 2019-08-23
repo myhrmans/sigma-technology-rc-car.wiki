@@ -1,7 +1,6 @@
 # [Harware](#)
 * [Chassi](Chassi)
 * [Steering](Steering)
-* [Steering Feedback](Steering-feedback)
 * [Motor](Motor)
 * [Arduino](Arduino)
 * [Jetson Nano with Camera](jetson-nano-with-camera)
