@@ -2,7 +2,7 @@
 * [Steering](Steering)
 * [Motor](Motor)
 * [Arduino](Arduino)
-* [Jetson Nano and Camera](jetson-nano-and-camera)
+* [Jetson Nano with Camera](jetson-nano-with-camera)
 
 # [Software](#)
 * [Python - Jetson Nano](Python)
