@@ -1,5 +1,0 @@
-# [Harware](#)
-* [Steering](Steering)
-* [Motor](Motor)
-* [Arduino](Arduino)
-* [Jetson Nano and Camera](jetson-nano-and-camera)
