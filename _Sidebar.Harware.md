@@ -1,6 +1,5 @@
 # [Harware](#)
-<ul>
-  [<li>Steering</li>](Steering)
+[Steering(Steering)
   <li>[Motor](Motor)</li>
   <li>[Arduino](Arduino)</li>
   <li>Jetson Nano and Camera</li>
